@@ -34,7 +34,7 @@ fields they don't provide without replacing their values.
 Targets Gameyfin 2.5.1's plugin API and requires JDK 25 or newer.
 The test task also verifies the packaged JAR's PF4J extension index and loads
 the plugin using the 2.5.1 `PluginContext` API. The JAR declares
-`Plugin-Requires: >=2.5.1` for Marketplace compatibility.
+`Plugin-Requires: >=2.8.0` for Marketplace compatibility.
 
 ```sh
 ./gradlew build

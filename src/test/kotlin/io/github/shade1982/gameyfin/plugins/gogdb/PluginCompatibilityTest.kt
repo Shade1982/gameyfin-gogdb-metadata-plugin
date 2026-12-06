@@ -34,8 +34,8 @@ class PluginCompatibilityTest {
             JarFile(pluginJar.toFile()).use { jar ->
                 val manifest = requireNotNull(jar.manifest).mainAttributes
                 assertEquals("io.github.shade1982.gameyfin.plugins.gogdb", manifest.getValue("Plugin-Id"))
-                assertEquals("0.1.3", manifest.getValue("Plugin-Version"))
-                assertEquals(">=2.5.1", manifest.getValue("Plugin-Requires"))
+                assertEquals("1.0.0", manifest.getValue("Plugin-Version"))
+                assertEquals(">=2.8.0", manifest.getValue("Plugin-Requires"))
 
                 val extensionIndex = jar.getInputStream(
                     requireNotNull(jar.getJarEntry("META-INF/extensions.idx"))
